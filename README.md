@@ -11,7 +11,7 @@
 | diffusion/ | DeepFloyd IF, Stable Diffusion UI(Colab) |
 | nlp/ | Hugging Face 튜토리얼·토큰 분류, TF Transformer 구현, MLM 미세조정, 한국어 BERT 사전학습, KcBERT·KcELECTRA NSMC, Sentence-Transformer 챗봇, FAISS, Mecab |
 | nlp/text-classification-2022/ | Sentence-BERT + FAISS 검색과 감성·유형 라벨 분류 학습·추론 실험 |
-| llm/ | PEFT LoRA 로드, 양자화 실험, KAN 구현 비교 |
+| llm/ | Pinecone·LlamaIndex RAG, PEFT LoRA 로드, 양자화 실험, KAN 구현 비교 |
 | pytorch-basics/ | PyTorch 빠른 시작(한국어), CS224N PyTorch 튜토리얼, Weights & Biases 연동 |
 | misc/ | 회귀 기초, 수업용 일차함수 시각화, 로또 API 수집, 크롤링 등 짧은 실습 |
 
