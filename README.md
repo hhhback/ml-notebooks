@@ -15,6 +15,15 @@
 | pytorch-basics/ | PyTorch 빠른 시작(한국어), CS224N PyTorch 튜토리얼, Weights & Biases 연동 |
 | misc/ | 회귀 기초, 수업용 일차함수 시각화, 로또 API 수집, 크롤링 등 짧은 실습 |
 
+## 직접 구현 / 튜토리얼 실습 구분
+
+| 구분 | 노트북 |
+|---|---|
+| 직접 구현 | multimodal/keclip/(CoCa 멀티모달 학습 등), nlp/text-classification-2022/, nlp/transformer_from_scratch_tf, multimodal/BLIP_VQA_ITM_GIT, llm/rag_pinecone_llamaindex, llm/peft_lora_load, nlp/hf_tokenizer_qa, nlp/mecab_konlpy, pytorch-basics/torch_scratch, misc/ |
+| 공개 튜토리얼 실습 | multimodal/interacting_with_CLIP·KELIP, KELIP_guided_diffusion, BLIP2_*, OFA_refcoco_inference, k_fashion_baseline, diffusion/, nlp/hf_tutorial·hf_token_classification·hf_how_to_guides, mlm_finetune_tf, korean_bert_pretraining, kcbert_*, kcelectra_nsmc, sentence_transformer_chatbot_ko, faiss_usage, llm/quantization_try, KAN_is_just_MLP, pytorch-basics/(torch_scratch 제외) |
+
+직접 구현한 주요 실험은 단독 저장소로도 정리했습니다: [korean-text-classification](https://github.com/hhhback/korean-text-classification), [keclip-coca-multimodal](https://github.com/hhhback/keclip-coca-multimodal).
+
 ## 실행 조건
 
 대부분 Google Colab GPU 런타임과 Google Drive 경로(`/content/drive/...`)를 전제로 합니다. 데이터·모델 가중치는 포함하지 않았습니다. API 키와 토큰은 `<REDACTED>`로 바꿨으므로 실행하려면 본인 키를 넣어야 합니다. 저장된 출력은 당시 실행 기록이며 이번 정리에서 다시 실행하지 않았습니다.
