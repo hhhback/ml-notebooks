@@ -1,0 +1,28 @@
+# Core & PyTorch
+torch>=2.0.0
+torchvision>=0.15.0
+torchaudio>=2.0.0
+numpy>=1.22.0
+scipy>=1.8.0
+scikit-learn>=1.0.0
+pandas>=1.4.0
+
+# Hugging Face & Transformers
+transformers>=4.30.0
+datasets>=2.12.0
+accelerate>=0.20.0
+peft>=0.3.0
+
+# Multimodal & Vision-Language
+ftfy>=6.1.0
+regex>=2023.0.0
+pillow>=9.5.0
+open_clip_torch>=2.20.0
+
+# NLP, Retrieval & Embeddings
+sentence-transformers>=2.2.0
+faiss-cpu>=1.7.4
+
+# Progress & Utilities
+tqdm>=4.64.0
+matplotlib>=3.5.0
