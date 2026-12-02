@@ -1,0 +1,9 @@
+# Compatibility baseline for the notebook APIs; Python 3.11 recommended.
+numpy==1.26.4
+pandas==2.2.2
+torch==2.3.1
+transformers==4.40.2
+sentence-transformers==2.7.0
+faiss-cpu==1.8.0.post1
+datasets==2.19.2
+pyarrow==16.1.0
